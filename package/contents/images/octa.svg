@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+ <defs>
+  <linearGradient id="ocean" x1="0.19" y1="0" x2="0.78" y2="1">
+   <stop stop-color="#23bfff"/><stop offset=".5" stop-color="#326af9"/><stop offset="1" stop-color="#5139d7"/>
+  </linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2=".6" y2="1">
+   <stop stop-color="#c3fff6"/><stop offset="1" stop-color="#49f7dc"/>
+  </linearGradient>
+ </defs>
+ <circle cx="64" cy="65.5" r="58" fill="#082a74" opacity=".22"/>
+ <circle cx="64" cy="64" r="58" fill="url(#ocean)"/>
+ <circle cx="64" cy="64" r="57.25" stroke="#fff" stroke-opacity=".21" stroke-width="1.5" fill="none"/>
+ <g fill="#ffffff">
+  <path d="M62 26 Q62 23 59 24 L39.2 32.2 Q36 33.5 38.4 35.9 L52 49.5 Q53 50.5 54.5 49.9 L60.5 47.4 Q62 46.8 62 45.4Z"/>
+  <path transform="rotate(-45 64 64)" d="M62 26 Q62 23 59 24 L39.2 32.2 Q36 33.5 38.4 35.9 L52 49.5 Q53 50.5 54.5 49.9 L60.5 47.4 Q62 46.8 62 45.4Z"/>
+  <path transform="rotate(-90 64 64)" d="M62 26 Q62 23 59 24 L39.2 32.2 Q36 33.5 38.4 35.9 L52 49.5 Q53 50.5 54.5 49.9 L60.5 47.4 Q62 46.8 62 45.4Z"/>
+  <path transform="rotate(-135 64 64)" d="M62 26 Q62 23 59 24 L39.2 32.2 Q36 33.5 38.4 35.9 L52 49.5 Q53 50.5 54.5 49.9 L60.5 47.4 Q62 46.8 62 45.4Z"/>
+  <path transform="rotate(180 64 64)" d="M62 26 Q62 23 59 24 L39.2 32.2 Q36 33.5 38.4 35.9 L52 49.5 Q53 50.5 54.5 49.9 L60.5 47.4 Q62 46.8 62 45.4Z"/>
+  <path transform="rotate(135 64 64)" d="M62 26 Q62 23 59 24 L39.2 32.2 Q36 33.5 38.4 35.9 L52 49.5 Q53 50.5 54.5 49.9 L60.5 47.4 Q62 46.8 62 45.4Z"/>
+  <path transform="rotate(90 64 64)" d="M62 26 Q62 23 59 24 L39.2 32.2 Q36 33.5 38.4 35.9 L52 49.5 Q53 50.5 54.5 49.9 L60.5 47.4 Q62 46.8 62 45.4Z"/>
+  <path fill="url(#mint)" transform="translate(2.2 -5.3) rotate(45 64 64)" d="M62 26 Q62 23 59 24 L39.2 32.2 Q36 33.5 38.4 35.9 L52 49.5 Q53 50.5 54.5 49.9 L60.5 47.4 Q62 46.8 62 45.4Z"/>
+ </g>
+</svg>
