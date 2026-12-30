@@ -1,0 +1,4 @@
+dist/
+*.qmlc
+__pycache__/
+.DS_Store
