@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Id": "org.local.octa",
+        "Name": "Octa Launcher",
+        "Name[ko]": "옥타 런처",
+        "Description": "Hold the left mouse button on an empty Folder View desktop area to open eight app shortcuts.",
+        "Icon": "view-grid",
+        "Category": "Application Launchers",
+        "Version": "1.1.1",
+        "License": "MIT",
+        "Authors": [
+            {
+                "Name": "kiek1224-spec"
+            }
+        ],
+        "Description[ko]": "폴더 보기 바탕화면 빈 곳을 길게 눌러 여는 팔각형 앱 메뉴"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
